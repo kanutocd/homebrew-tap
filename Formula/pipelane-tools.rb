@@ -1,28 +1,28 @@
 class PipelaneTools < Formula
   desc "Parallel cat, grep and statistics for plain and gzip logs"
   homepage "https://github.com/kanutocd/pipelane-tools"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.4.0/pipelane-tools-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1513e7d8421844045a3937dd77ebc1b9469a831d189824f1438f3e839b804b19"
+      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.5.0/pipelane-tools-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0c74fec630597cbb384972113fa255c69c306ab8def8990f730363e0afbb0c8c"
     end
     on_intel do
-      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.4.0/pipelane-tools-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "25be136cffa15d87b7288f24cca8d4c6887621fe3b333ffe13d5229b8d5f9047"
+      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.5.0/pipelane-tools-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2a9735bed16f089af2d4541557e9f9edfea2b408eb6b4c382a7785da736b1a87"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.4.0/pipelane-tools-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1fdd2715d6add779886d9d45020e11109be2d3fc8b241f788ec9009d3bc6e6c3"
+      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.5.0/pipelane-tools-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a6066040a62324beeacad13702fcd5150d6d3dd87519c6eeba9cf8835d111f29"
     end
     on_intel do
-      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.4.0/pipelane-tools-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "14951369f090259cdca04482bb05b27d5f9aa34133e2f09b021861651961bd5c"
+      url "https://github.com/kanutocd/pipelane-tools/releases/download/v0.5.0/pipelane-tools-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dae18419c54215a8b6c5270ce3620a85b80357e0db5b2abcf533bda055170933"
     end
   end
 
